@@ -53,7 +53,7 @@ Validation rule used: titles 40–60 chars, descriptions 150–160 chars. A scri
 | Field | Value | Chars |
 |---|---|---|
 | Title | `Google Review Management Service \| Rank Higher on Maps` | 54 |
-| Description | `A Google review management service that asks every happy customer automatically, protects your rating, and lifts your map ranking. See your competitor gap.` | 155 |
+| Description | `A Google review management service that asks every customer automatically, protects your rating, and lifts your map ranking. See your competitor gap.` | 149 |
 | OG title | `The Company With More Reviews Wins the Click \| WEBsynthiq` | 57 |
 | OG image | `og-google-reviews.jpg` | 1200×630 |
 

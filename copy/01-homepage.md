@@ -74,7 +74,7 @@ An AI voice agent that picks up on the first ring, answers real questions about 
 
 ### Card 3 — Google Reviews
 **Headline:** Become the obvious choice on the map
-An automated system that asks every happy customer for a review at the moment they're happiest, then helps you respond to all of them. More reviews, higher rating, better map rankings, more calls.
+An automated system that asks every customer for a review right after the job, then helps you respond to all of them. More reviews, higher rating, better map rankings, more calls.
 **Link:** See review management → `/google-reviews`
 
 ### Card 4 — Meta Ads

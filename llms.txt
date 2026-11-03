@@ -12,7 +12,7 @@
 
 - [Website Design](https://websynthiq.com/website-design): Fast, mobile-first websites for service businesses, built to turn visitors into booked jobs. Live in 2 to 4 days. Free website audit.
 - [AI Receptionist](https://websynthiq.com/ai-receptionist): Answers every call 24/7, books jobs into your calendar, texts the owner the details, and sends missed-call text-back.
-- [Google Review Management](https://websynthiq.com/google-reviews): Automatically asks every happy customer for a review, protects your rating, and lifts your Google Maps ranking.
+- [Google Review Management](https://websynthiq.com/google-reviews): Automatically asks every customer for a review, protects your rating, and lifts your Google Maps ranking.
 - [Meta Ads Management](https://websynthiq.com/meta-ads): Facebook and Instagram campaigns built, tracked, and optimized weekly around one number: cost per booked job.
 
 ## Pricing

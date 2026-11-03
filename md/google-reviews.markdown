@@ -1,6 +1,6 @@
 # Google Review Management Service | Rank Higher on Maps
 
-> A Google review management service that asks every happy customer automatically, protects your rating, and lifts your map ranking. See your competitor gap.
+> A Google review management service that asks every customer automatically, protects your rating, and lifts your map ranking. See your competitor gap.
 
 Canonical: https://websynthiq.com/google-reviews
 
@@ -10,7 +10,7 @@ Google Reviews
 
 # The company with more reviews wins the click.
 
-Our Google review management service asks every happy customer for a review automatically right after the job, while they still love you. More reviews, a higher rating, and a map listing that shows up before your competitors'.
+Our Google review management service asks every customer for a review automatically right after the job, while it's still fresh. More reviews, a higher rating, and a map listing that shows up before your competitors'.
 
 [Book a Free Growth Audit](https://websynthiq.com/google-reviews#book)
 [Call (916) 235-9935](tel:+19162359935)
@@ -61,9 +61,9 @@ The request goes out by text and email as soon as the job is marked complete, th
 
 One link straight to your Google review form. No account hunting, no searching for your company on Google. Every extra step cuts your response rate.
 
-### Routes unhappy customers to you first
+### Gives every customer a direct line to you
 
-Before a frustrated customer reaches Google, the flow gives them a way to tell you directly, so you get the chance to fix it. Nobody is blocked from posting publicly, and Google's policies are respected. Fewer 1-stars, more solved problems.
+Every request also includes a private way to reach you, so anyone with a problem can tell you directly and you get the chance to fix it. Every customer gets the same Google review link, nobody is filtered out or blocked from posting, and Google's policies are respected. More solved problems, fewer surprises.
 
 ### Responds to every review
 
@@ -137,7 +137,7 @@ Look at the three businesses ranking above you in the map pack for your main ser
 
 Is it against Google's rules to ask for reviews?
 
-Asking is explicitly allowed. What's not allowed is paying for reviews, offering incentives, writing them yourself, or blocking unhappy customers from posting. Our system does none of those. It asks everyone, and it gives dissatisfied customers a direct line to you first, which they're free to use or ignore.
+Asking is explicitly allowed. What's not allowed is paying for reviews, offering incentives, writing them yourself, or blocking unhappy customers from posting. Our system does none of those. It asks everyone, and it also gives every customer a private way to reach you, which they're free to use or ignore.
 
 What do we do about a bad review?
 

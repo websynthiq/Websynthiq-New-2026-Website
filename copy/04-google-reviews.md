@@ -18,7 +18,7 @@
 4. `More Google Reviews. Higher Map Rankings.` (41)
 
 **Meta description (158 chars):**
-`A Google review management service that asks every happy customer automatically, protects your rating, and pushes your business up the map. Live in under a week.`
+`A Google review management service that asks every customer automatically, protects your rating, and pushes your business up the map. Live in under a week.`
 
 **H1:** The company with more reviews wins the click.
 
@@ -31,7 +31,7 @@
 **H1:** The company with more reviews wins the click.
 
 **Subhead:**
-Our Google review management service asks every happy customer for a review automatically right after the job, while they still love you. More reviews, a higher rating, and a map listing that shows up before your competitors'.
+Our Google review management service asks every customer for a review automatically right after the job, while it's still fresh. More reviews, a higher rating, and a map listing that shows up before your competitors'.
 
 **Primary CTA:** Book a Free Growth Audit
 **Under-button microcopy:** We'll compare your review profile to your top 3 competitors, live.
@@ -66,7 +66,7 @@ The request goes out by text and email as soon as the job is marked complete, th
 **Makes it a two-tap job**
 One link straight to your Google review form. No account hunting, no searching for your business name. Every extra step cuts your response rate.
 
-**Routes unhappy customers to you first**
+**Gives every customer a direct line to you**
 Before a frustrated customer reaches Google, the flow gives them a way to tell you directly, so you get the chance to fix it. That's service recovery, not review gating: nobody is blocked from posting publicly, and Google's policies are respected. Fewer 1-stars, more solved problems.
 
 **Responds to every review**
@@ -145,7 +145,7 @@ Ask every customer, ask immediately after the work is done, and make it a two-ta
 Look at the three businesses ranking above you in the map pack for your main service. Your target is to pass the highest of them, then keep going. In most local markets that gap is smaller than owners expect, and steady weekly velocity closes it faster than a one-time push.
 
 **Is it against Google's rules to ask for reviews?**
-Asking is explicitly allowed. What's not allowed is paying for reviews, offering incentives, writing them yourself, or blocking unhappy customers from posting. Our system does none of those. It asks everyone, and it gives dissatisfied customers a direct line to you first, which they're free to use or ignore.
+Asking is explicitly allowed. What's not allowed is paying for reviews, offering incentives, writing them yourself, or blocking unhappy customers from posting. Our system does none of those. It asks everyone, and it also gives every customer a private way to reach you, which they're free to use or ignore.
 
 **What do we do about a bad review?**
 Respond publicly, quickly, and without arguing: acknowledge, state the facts briefly, and move the conversation offline. Handled well, a bad review with a good response often builds more trust than a wall of perfect five stars. We write these for you.

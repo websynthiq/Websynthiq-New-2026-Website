@@ -84,7 +84,7 @@ Hear it answer](https://websynthiq.com/ai-receptionist#demo)
 
 ### Become the obvious choice on the map
 
-An automated system that asks every happy customer for a review at the moment they're happiest, then helps you respond to all of them. More reviews, higher rating, better map rankings, more calls.
+An automated system that asks every customer for a review right after the job, then helps you respond to all of them. More reviews, higher rating, better map rankings, more calls.
 
 See review management](https://websynthiq.com/google-reviews)
 [04 / Meta Ads
@@ -216,7 +216,7 @@ Who's behind this
 
 Before WEBsynthiq, I was an aircraft dispatcher. In dispatch, a missed call isn't an inconvenience. Someone's on the other end who needs an answer right now, and if you don't pick up, nobody else will.
 
-That's the whole idea behind what I build. Your customers call the same way: ready to book, right now, and gone the second they hit voicemail. So I build systems that answer every call, follow up on every lead, and ask every happy customer for a review automatically.
+That's the whole idea behind what I build. Your customers call the same way: ready to book, right now, and gone the second they hit voicemail. So I build systems that answer every call, follow up on every lead, and ask every customer for a review automatically.
 
 I started WEBsynthiq in 2025 in Sacramento, and I work with service businesses here and across the country, from The Flamingo House and Darling Aviary to Renton Ruta Segura in Seattle.
 

@@ -116,7 +116,7 @@ FAQ
 
 How much do small business web design services cost?
 
-Price moves with the number of service pages, whether you need copywriting and photography, and whether you're adding booking or payment functionality. You get a fixed quote before any work begins — no line-item surprises.
+A custom website starts at $499 flat + $99/month, which covers hosting, your domain, maintenance and changes. Price moves with the number of service pages, whether you need copywriting and photography, and whether you're adding booking or payment functionality. You get a fixed quote before any work begins — no line-item surprises.
 
 How long does it take to build?
 

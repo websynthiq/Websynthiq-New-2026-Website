@@ -126,7 +126,7 @@ No line-item surprises. You get the full number in writing before we start.
 **H2:** Common questions about small business web design services
 
 **How much do small business web design services cost?**
-Ours start at `[$X,XXX]` for a service business site with `[X]` pages. Price moves with the number of service pages, whether you need copywriting and photography, and whether you're adding booking or payment functionality. You get a fixed quote before any work begins.
+A custom website starts at $499 flat + $99/month, which covers hosting, your domain, maintenance and changes. Price moves with the number of service pages, whether you need copywriting and photography, and whether you're adding booking or payment functionality. You get a fixed quote before any work begins.
 
 **How long does it take to build?**
 Two to four days for most service businesses, measured from the day we have your content and access. The most common delay is waiting on photos and logins — get those ready and we move fast.
