@@ -1,6 +1,6 @@
 # Sacramento Web Design for Service Businesses | WEBsynthiq
 
-> Sacramento web design for service businesses. Fast, mobile-first websites built to turn visitors into booked jobs. Live in 2–4 days. Free website audit.
+> Sacramento web design for service businesses. A website designer building fast, mobile-first sites that book jobs. Live in 2–4 days. Free website audit.
 
 Canonical: https://websynthiq.com/website-design
 
@@ -110,6 +110,34 @@ Day 4
 
 We migrate, test on real devices, set up call and form tracking, and hand you a dashboard with the numbers that matter.
 
+What clients say
+
+## Results from real clients
+
+★★★★★
+> **Highly Recommend for Driving Schools – Fabian is the Best!**
+>
+> “I cannot say enough good things about Websynthiq and our web designer, Fabian. We run Renton Ruta Segura, a driving school, and our main goal was to increase our visibility and bring in more clients. Websynthiq delivered exactly that.
+>
+> Since launching the new site, we have seen a steady stream of new students coming to us directly through the website. Fabian was fantastic to work with—professional, responsive, and he really understood what we needed to succeed. We are absolutely thrilled with the service and highly recommend Websynthiq to any small business looking to grow. Thank you, Fabian!”
+
+Giovanni G, Renton Ruta Segura (driving school) · Google review
+
+★★★★★
+> “Websynthic hands down deserves all five stars and more. The website I’d dreamed of but was unable to create on my own was done beautifully and captured exactly what I wanted to showcase my work. Fabian, who I was able to communicate directly with easily and swiftly, helped my dream of sharing what I love most with the world and I couldn’t be happier!”
+
+Kaitlynn C · Google review
+
+[Read our reviews on Google](https://share.google/SXcuYoJjGl1R3kotM)
+
+Sacramento website designer
+
+## A Sacramento website designer for local service businesses
+
+WEBsynthiq is a Sacramento web design company run by founder Fabian. We build websites for service businesses in Sacramento and Sacramento County, and for clients across the US and around the world. Every site is built to turn searches into phone calls: a page for each service, click-to-call on every screen, and a quote form that takes seconds.
+
+Already have a site? We will tell you plainly whether it needs a rebuild or a tune-up. See how it fits with our [AI receptionist](https://websynthiq.com/ai-receptionist), [Google review management](https://websynthiq.com/google-reviews) and [Meta ads](https://websynthiq.com/meta-ads), or [contact us](https://websynthiq.com/contact) for a free website audit.
+
 FAQ
 
 ## Common questions about small business web design
@@ -163,18 +191,29 @@ Growth systems for service businesses. A website that converts, an AI receptioni
 
 ### Services
 
-- [Website Design](https://websynthiq.com/website-design)
+- [Sacramento Web Design](https://websynthiq.com/website-design)
 - [AI Receptionist](https://websynthiq.com/ai-receptionist)
 - [Google Reviews](https://websynthiq.com/google-reviews)
 - [Meta Ads](https://websynthiq.com/meta-ads)
 
 ### Contact
 
-- [About Us](https://websynthiq.com/#about)
-- [Contact Us](https://websynthiq.com/#contact)
+- [About Us](https://websynthiq.com/about)
+- [Contact Us](https://websynthiq.com/contact)
 - [(916) 235-9935](tel:+19162359935)
 - [info@websynthiq.com](mailto:info@websynthiq.com)
 - [Book a Free Growth Audit](https://websynthiq.com/website-design#book)
 
-© 2026 WEBsynthiq. All rights reserved. · [About](https://websynthiq.com/#about) · [Contact](https://websynthiq.com/#contact) · [Privacy Policy](https://websynthiq.com/privacy-policy) · [Terms & Conditions](https://websynthiq.com/terms-and-conditions)
-United States · Serving service businesses nationwide
+### Find us
+
+WEBsynthiq
+Based in Sacramento, CA
+Serving clients across the US and worldwide
+Mon to Fri, 9am to 5pm Pacific
+
+- [Google Business Profile](https://share.google/SXcuYoJjGl1R3kotM)
+- [Instagram](https://www.instagram.com/websynthiq.ai)
+- [Facebook](https://www.facebook.com/profile.php?id=61582997450642)
+
+© 2026 WEBsynthiq (Elevate Media Agency LLC). All rights reserved. · [About](https://websynthiq.com/about) · [Contact](https://websynthiq.com/contact) · [Privacy Policy](https://websynthiq.com/privacy-policy) · [Terms & Conditions](https://websynthiq.com/terms-and-conditions)
+Sacramento, CA · Serving service businesses nationwide and worldwide

@@ -2,7 +2,7 @@
 
 > WEBsynthiq is a Sacramento, California digital marketing agency for appointment-driven service businesses. It builds websites that convert, runs 24/7 AI receptionists, automates Google review collection, and manages Meta (Facebook and Instagram) ads, sold as flat monthly plans with no contracts and no setup fees.
 
-- Founded in 2025 by Fabian, a former aircraft dispatcher. Based in Sacramento, CA; serves Sacramento County and clients nationwide.
+- Founded in 2025 by Fabian, a former aircraft dispatcher. Based in Sacramento, CA; serves clients in Sacramento, across the US and worldwide.
 - Who it's for: home services, HVAC, plumbing, roofing, electrical, landscaping, auto repair, dental, med spas, and other local businesses whose revenue depends on people calling and booking.
 - Contact: (916) 235-9935, info@websynthiq.com. Hours: Monday to Friday, 9am to 5pm Pacific.
 - 24/7 AI receptionist demo line: (916) 313-8661.
@@ -27,8 +27,8 @@
 ## Company
 
 - [Home](https://websynthiq.com/): Overview of the four services, results timeline, FAQ, and free growth audit.
-- [About](https://websynthiq.com/#about): Who runs WEBsynthiq and how it works with clients.
-- [Contact](https://websynthiq.com/#contact): Book a free growth audit or get in touch.
+- [About](https://websynthiq.com/about): Who runs WEBsynthiq and how it works with clients.
+- [Contact](https://websynthiq.com/contact): Book a free growth audit or get in touch.
 
 ## Optional
 

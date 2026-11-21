@@ -29,6 +29,8 @@ PAGES = [
     "ai-receptionist",
     "google-reviews",
     "meta-ads",
+    "about",
+    "contact",
     "privacy-policy",
     "terms-and-conditions",
 ]

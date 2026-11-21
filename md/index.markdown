@@ -1,6 +1,6 @@
 # Sacramento Digital Marketing Agency | WEBsynthiq
 
-> Sacramento digital marketing agency for service businesses: websites that convert, 24/7 AI receptionists, Google reviews and Meta ads. Free growth audit.
+> Sacramento digital marketing agency for service businesses: websites, AI receptionist, Google reviews and Meta ads from $297/mo. Free growth audit.
 
 Canonical: https://websynthiq.com/
 
@@ -17,7 +17,7 @@ WEBsynthiq is a Sacramento digital marketing agency for local service businesses
 
 15 minutes. No pitch unless you ask for one.
 
-**Founder-run** · Nationwide
+**Founder-run** · Nationwide & worldwide
 
 Four systems · **One outcome**
 
@@ -210,6 +210,26 @@ Not sure which plan fits? Book a free demo first. We'll answer your questions an
 
 A custom website with hosting, domain, maintenance and changes, for businesses that only need a site.
 
+What clients say
+
+## Results from real clients
+
+★★★★★
+> **Highly Recommend for Driving Schools – Fabian is the Best!**
+>
+> “I cannot say enough good things about Websynthiq and our web designer, Fabian. We run Renton Ruta Segura, a driving school, and our main goal was to increase our visibility and bring in more clients. Websynthiq delivered exactly that.
+>
+> Since launching the new site, we have seen a steady stream of new students coming to us directly through the website. Fabian was fantastic to work with—professional, responsive, and he really understood what we needed to succeed. We are absolutely thrilled with the service and highly recommend Websynthiq to any small business looking to grow. Thank you, Fabian!”
+
+Giovanni G, Renton Ruta Segura (driving school) · Google review
+
+★★★★★
+> “Websynthic hands down deserves all five stars and more. The website I’d dreamed of but was unable to create on my own was done beautifully and captured exactly what I wanted to showcase my work. Fabian, who I was able to communicate directly with easily and swiftly, helped my dream of sharing what I love most with the world and I couldn’t be happier!”
+
+Kaitlynn C · Google review
+
+[Read our reviews on Google](https://share.google/SXcuYoJjGl1R3kotM)
+
 Who's behind this
 
 ## Hi, I'm Fabian. When you call, you get me.
@@ -218,9 +238,9 @@ Before WEBsynthiq, I was an aircraft dispatcher. In dispatch, a missed call isn'
 
 That's the whole idea behind what I build. Your customers call the same way: ready to book, right now, and gone the second they hit voicemail. So I build systems that answer every call, follow up on every lead, and ask every customer for a review automatically.
 
-I started WEBsynthiq in 2025 in Sacramento, and I work with service businesses here and across the country, from The Flamingo House and Darling Aviary to Renton Ruta Segura in Seattle.
+I started WEBsynthiq in 2025 in Sacramento, and I work with service businesses here, across the country and around the world, from The Flamingo House and Darling Aviary to Renton Ruta Segura in Seattle.
 
-No account managers. No handoffs. The person you talk to is the person building your system.
+No account managers. No handoffs. The person you talk to is the person building your system. [More about WEBsynthiq](https://websynthiq.com/about)
 
 [Book a Demo with Fabian](https://link.websynthiq.com/widget/bookings/discover-your-new-website)
 
@@ -233,7 +253,7 @@ Founded
 :   2025 · Sacramento, CA
 
 Clients
-:   Sacramento & nationwide
+:   Sacramento, nationwide & worldwide
 
 Direct line
 :   [(916) 235-9935](tel:+19162359935)
@@ -252,7 +272,7 @@ There are three plans. The Core System is $297/month and includes a custom websi
 
 Who runs WEBsynthiq?
 
-WEBsynthiq is run by founder Fabian, a former aircraft dispatcher, from Sacramento, California. It was founded in 2025 and serves service businesses in Sacramento and nationwide.
+WEBsynthiq is run by founder Fabian, a former aircraft dispatcher, from Sacramento, California. It was founded in 2025 and serves service businesses in Sacramento, nationwide and worldwide.
 
 What are your hours?
 
@@ -264,7 +284,7 @@ The AI receptionist starts capturing calls the day it goes live. Reviews move wi
 
 Do you work with businesses in my area?
 
-Yes. I work with service businesses in Sacramento and nationwide. Your service area is a targeting setting, not a limitation.
+Yes. I work with service businesses in Sacramento, nationwide and worldwide. Your service area is a targeting setting, not a limitation.
 
 What industries do you work with?
 
@@ -293,18 +313,29 @@ Growth systems for service businesses. A website that converts, an AI receptioni
 
 ### Services
 
-- [Website Design](https://websynthiq.com/website-design)
+- [Sacramento Web Design](https://websynthiq.com/website-design)
 - [AI Receptionist](https://websynthiq.com/ai-receptionist)
 - [Google Reviews](https://websynthiq.com/google-reviews)
 - [Meta Ads](https://websynthiq.com/meta-ads)
 
 ### Contact
 
-- [About Us](https://websynthiq.com/#about)
-- [Contact Us](https://websynthiq.com/#contact)
+- [About Us](https://websynthiq.com/about)
+- [Contact Us](https://websynthiq.com/contact)
 - [(916) 235-9935](tel:+19162359935)
 - [info@websynthiq.com](mailto:info@websynthiq.com)
 - [Book a Free Growth Audit](https://websynthiq.com/#book)
 
-© 2026 WEBsynthiq. All rights reserved. · [About](https://websynthiq.com/#about) · [Contact](https://websynthiq.com/#contact) · [Privacy Policy](https://websynthiq.com/privacy-policy) · [Terms & Conditions](https://websynthiq.com/terms-and-conditions)
-United States · Serving service businesses nationwide
+### Find us
+
+WEBsynthiq
+Based in Sacramento, CA
+Serving clients across the US and worldwide
+Mon to Fri, 9am to 5pm Pacific
+
+- [Google Business Profile](https://share.google/SXcuYoJjGl1R3kotM)
+- [Instagram](https://www.instagram.com/websynthiq.ai)
+- [Facebook](https://www.facebook.com/profile.php?id=61582997450642)
+
+© 2026 WEBsynthiq (Elevate Media Agency LLC). All rights reserved. · [About](https://websynthiq.com/about) · [Contact](https://websynthiq.com/contact) · [Privacy Policy](https://websynthiq.com/privacy-policy) · [Terms & Conditions](https://websynthiq.com/terms-and-conditions)
+Sacramento, CA · Serving service businesses nationwide and worldwide

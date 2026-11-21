@@ -87,18 +87,29 @@ Growth systems for service businesses. A website that converts, an AI receptioni
 
 ### Services
 
-- [Website Design](https://websynthiq.com/website-design)
+- [Sacramento Web Design](https://websynthiq.com/website-design)
 - [AI Receptionist](https://websynthiq.com/ai-receptionist)
 - [Google Reviews](https://websynthiq.com/google-reviews)
 - [Meta Ads](https://websynthiq.com/meta-ads)
 
 ### Contact
 
-- [About Us](https://websynthiq.com/#about)
-- [Contact Us](https://websynthiq.com/#contact)
+- [About Us](https://websynthiq.com/about)
+- [Contact Us](https://websynthiq.com/contact)
 - [(916) 235-9935](tel:+19162359935)
 - [info@websynthiq.com](mailto:info@websynthiq.com)
 - [Book a Free Growth Audit](https://websynthiq.com/#book)
 
-© 2026 WEBsynthiq. All rights reserved. · [About](https://websynthiq.com/#about) · [Contact](https://websynthiq.com/#contact) · [Privacy Policy](https://websynthiq.com/privacy-policy) · [Terms & Conditions](https://websynthiq.com/terms-and-conditions)
-United States · Serving service businesses nationwide
+### Find us
+
+WEBsynthiq
+Based in Sacramento, CA
+Serving clients across the US and worldwide
+Mon to Fri, 9am to 5pm Pacific
+
+- [Google Business Profile](https://share.google/SXcuYoJjGl1R3kotM)
+- [Instagram](https://www.instagram.com/websynthiq.ai)
+- [Facebook](https://www.facebook.com/profile.php?id=61582997450642)
+
+© 2026 WEBsynthiq (Elevate Media Agency LLC). All rights reserved. · [About](https://websynthiq.com/about) · [Contact](https://websynthiq.com/contact) · [Privacy Policy](https://websynthiq.com/privacy-policy) · [Terms & Conditions](https://websynthiq.com/terms-and-conditions)
+Sacramento, CA · Serving service businesses nationwide and worldwide
