@@ -18,7 +18,17 @@ By using this website, you certify that you have read and reviewed this Agreemen
 
 ## Scope of This Agreement
 
-These Terms and Conditions govern your use of this website and any information, content, or communications made available through it. They do not, by themselves, govern any client engagement, project, or paid service. Client engagements are governed exclusively by a separate written service agreement signed by both parties. Where a signed service agreement conflicts with these Terms, the signed service agreement controls with respect to that engagement.
+These Terms and Conditions govern your use of this website, any self-serve subscription purchased through our checkout links, and any information, content, or communications made available through it. Where a separate written service agreement is signed by both parties and conflicts with these Terms, the signed service agreement controls with respect to that engagement.
+
+## Subscriptions, Pass-Through Usage & 14-Day Money-Back Guarantee
+
+**Monthly Subscription:** The Complete Booking Engine is billed month-to-month at $297/month with no long-term contract, no setup fees, and no cancellation fees. You may cancel anytime before your next billing date by emailing [info@websynthiq.com](mailto:info@websynthiq.com) or calling [(916) 235-9935](tel:+19162359935).
+
+**Separate Client Costs:** Your monthly subscription covers our build, hosting, maintenance, ongoing website revisions, AI booking engine setup, Google review automation, and Meta ad management. Pass-through usage fees for SMS, phone/AI minutes, and email are billed separately based on actual client usage. Meta advertising spend is paid directly by you to Meta ($20/day minimum recommended).
+
+**Website Ownership:** Under the $297/month plan, your custom website build is included at no upfront fee and becomes yours to keep after three consecutive months of active paid service, even if you cancel afterward.
+
+**14-Day Money-Back Guarantee:** If you are unsatisfied for any reason within 14 calendar days of your initial signup, contact us at [info@websynthiq.com](mailto:info@websynthiq.com) or [(916) 235-9935](tel:+19162359935) for a full refund of your $297 subscription fee. Third-party Meta ad spend and carrier/messaging usage already consumed are non-refundable. Advertising and marketing results vary by market, offer, and budget and are not guaranteed.
 
 ## Privacy Policy
 

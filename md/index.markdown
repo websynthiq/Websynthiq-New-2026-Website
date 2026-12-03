@@ -1,6 +1,6 @@
 # Sacramento Digital Marketing Agency | WEBsynthiq
 
-> Sacramento digital marketing agency for service businesses: websites, AI receptionist, Google reviews and Meta ads from $297/mo. Free growth audit.
+> Sacramento digital marketing agency for service businesses: websites, AI booking engine, Google reviews, and Meta ads for $297/mo all-inclusive. Free growth audit.
 
 Canonical: https://websynthiq.com/
 
@@ -59,7 +59,7 @@ The systems
 
 ## Four systems. One outcome: a fuller calendar.
 
-Take one. Take all four. They work alone and compound together.
+All four systems. One $297/month plan. Built to work together from day one.
 
 [01 / Website Design
 
@@ -68,7 +68,7 @@ Take one. Take all four. They work alone and compound together.
 Fast, mobile-first, built around one action: get in touch. Clear service pages, real photos, a quote form that takes 20 seconds, and click-to-call on every screen.
 
 See website design](https://websynthiq.com/website-design)
-[02 / AI Receptionist
+[02 / AI Booking Engine & Receptionist
 
 ### Every call answered. 24/7. Even at 11pm on a Sunday.
 
@@ -142,73 +142,66 @@ No account manager relay race. Questions get answered by the founder, the person
 
 Pricing
 
-## Simple pricing. No contracts. No setup fees.
+## One plan. Everything included. No setup fees.
 
-Month-to-month. You stay because it works.
+Month-to-month. 14-day money-back guarantee. You stay because it works.
 
-Core System
+The Complete Booking Engine
+All-Inclusive
 
 $297/month
 
-Everything you need to capture, nurture, and book leads on autopilot.
+Your website, AI booking engine, Google reviews, and Meta ad management in one flat monthly plan — no contracts, no setup fees, and no paid add-ons for core features.
 
-- Custom website, hosting, domain, and maintenance included
-- 24/7 AI Website Chat Agent that answers questions and books appointments
-- Automated appointment reminders by email and SMS
-- Automated Google review system & ongoing SEO
+[Get Started — $297/mo](https://buy.stripe.com/aFa5kE2FZ4IEdx30R20480a)
 
-**Note:** Your website build is free, and it's yours to keep after three months of service, even if you cancel.
+No contracts · Cancel anytime · 14-day money-back guarantee
 
-[Get Core System](https://buy.stripe.com/aFa5kE2FZ4IEdx30R20480a)
+**Only extra costs:** Your pass-through usage fees for SMS, phone, and email, plus your Meta ad spend paid directly to Meta ($20/day minimum).
 
-Call Capture System
+Everything included every month
 
-$497/month
+- Custom website build, hosting, maintenance, and ongoing website revisions
+- 24/7 AI Booking Engine (AI receptionist) answering calls on the first ring and booking jobs straight to your calendar
+- AI website chat agent, missed-call text-back, and instant owner alerts
+- Automated appointment reminders by SMS and email
+- Automated Google review generation engine & local SEO foundation
+- Done-for-you Meta (Facebook & Instagram) ad setup, creative, and ongoing management
 
-Every call answered. Every lead booked. No ads required.
+**Website ownership & guarantee:** Your website build is free and yours to keep after three months of service, even if you cancel. Unsatisfied within 14 days of signup? Get a full refund of your $297.
 
-- Everything in Core System
-- 24/7 AI Receptionist that answers every call on the first ring and books jobs
-- Missed-call text-back within seconds
-- Instant owner alerts with the caller's name, number, need, and urgency
-- Includes up to 750 AI minutes a month
+What happens after you sign up
 
-**Note:** Your website build is free, and it's yours to keep after three months of service, even if you cancel.
+01
+Today
 
-[Get Call Capture](https://buy.stripe.com/8x2eVe0xR8YU8cJ0R20480b)
+### Checkout & onboarding
 
-All-Inclusive Growth System
-Most Popular
+Complete checkout and book a quick 15-minute intake call so we have your services, service area, and calendar.
 
-$697/month
+02
+Days 1–4
 
-One flat bill. Includes up to 1,500 AI minutes a month, 50% more than a typical business uses.
+### Build & approval
 
-- Custom high-performance website with hosting, domain, and ongoing changes included
-- 24/7 AI Receptionist answering missed calls and booking jobs
-- AI web chat agent qualifying visitors live on your site
-- Automated appointment booking, straight onto your calendar
-- Automated appointment reminders by email and SMS
-- Automated Google review generation engine
-- Ongoing local SEO optimization
+We build your website, AI booking engine, Google review system, and Meta ads. Nothing goes live until you approve it.
 
-**Meta Ads management included**, free, every month ($300/mo value). You just cover your ad budget to Meta, minimum $20/day.
+03
+Ongoing
 
-[Get All-Inclusive](https://buy.stripe.com/28E9AU80j7UQ9gNczK0480c)
+### Launch & optimize
 
-Not sure which plan fits? Book a free demo first. We'll answer your questions and point you to the right system. No pressure.
+Your system runs 24/7 while we manage your ads, handle website revisions, and report on booked jobs every month.
+
+Want to see the system live before signing up? Book a quick demo with Fabian. No pressure.
 
 [Book a Demo](https://link.websynthiq.com/widget/bookings/discover-your-new-website)
 
-### Add-On Services
+### Website-Only Option
 
-**Meta Ads Management**$300/month
+**Standalone Custom Web Build**From $499 flat + $99/month
 
-*Free on the All-Inclusive plan.* Facebook & Instagram campaigns built around cost-per-booked-job. Direct ad budget paid to Meta ($20/day minimum).
-
-**Custom Web Build**From $499 flat + $99/month
-
-A custom website with hosting, domain, maintenance and changes, for businesses that only need a site.
+Only need a website without the AI booking engine, reviews, or Meta ads? Includes custom build, hosting, domain, maintenance, and ongoing changes.
 
 What clients say
 
@@ -262,37 +255,61 @@ FAQ
 
 ## Questions service business owners ask us
 
-Do I have to buy all four services?
+What's included in the $297/month plan?
 
-No. Most clients start with the one leak that's costing them the most — usually the AI receptionist or the website — and add the others once they see it working.
+The Complete Booking Engine is $297/month and includes your custom website build, hosting, maintenance, and ongoing website revisions, a 24/7 AI Booking Engine (AI receptionist, web chat, missed-call text-back, calendar booking, and automated reminders), automated Google review generation, and done-for-you Meta (Facebook and Instagram) ad management. No contracts, no setup fees, and no paid add-ons for core features. See [pricing](https://websynthiq.com/#pricing) for the full list.
 
-How much does WEBsynthiq cost?
+Why is it only $297/month? What's the catch?
 
-There are three plans. The Core System is $297/month and includes a custom website with hosting and domain, a 24/7 AI website chat agent, automated appointment reminders, an automated Google review system and ongoing SEO. The Call Capture System is $497/month and adds a 24/7 AI receptionist, missed-call text-back and instant owner alerts, with up to 750 AI minutes a month. The All-Inclusive Growth System is $697/month, includes up to 1,500 AI minutes a month, and comes with Meta Ads management free ($300/mo value). Otherwise, Meta Ads management is $300/month plus ad spend. No contracts and no setup fees. See [pricing](https://websynthiq.com/#pricing) for the full breakdown.
+There is no catch. We run one standardized system built specifically for local service businesses, we don't carry a bloated sales team or high-ticket commissions, and you work directly with the founder. Keeping overhead low lets us offer everything at $297/month while you cover your own pass-through SMS, phone, and email usage plus your Meta ad spend.
 
-Who runs WEBsynthiq?
+What are the extra fees for SMS, phone, and email?
 
-WEBsynthiq is run by founder Fabian, a former aircraft dispatcher, from Sacramento, California. It was founded in 2025 and serves service businesses in Sacramento, nationwide and worldwide.
+Your $297/month covers our full build, software, and management. The only extra platform charges are your actual pass-through usage fees for SMS messages, phone/AI minutes, and emails sent on your behalf. You only pay for what your business uses, with no surprise tier jumps.
 
-What are your hours?
+Do I pay for my own Meta ads, and how much should I spend?
 
-Monday–Friday, 9am–5pm Pacific, at [(916) 235-9935](tel:+19162359935). Want to hear the AI receptionist and try it yourself? Call the 24/7 demo line at [(916) 313-8661](tel:+19163138661).
+Yes. Ad spend is separate from the $297/month fee and paid directly to Meta from your own ad account, with a $20/day minimum so Meta's delivery system has enough data to optimize. We never take a percentage of your ad spend.
+
+Is there a contract? Can I cancel anytime?
+
+No contract, no setup fees, and no cancellation fees. Everything is month-to-month, and you can cancel anytime if it isn't paying for itself.
+
+How does the 14-day money-back guarantee work?
+
+If you are unsatisfied for any reason within 14 days of signing up, email [info@websynthiq.com](mailto:info@websynthiq.com) or call [(916) 235-9935](tel:+19162359935) and we will refund your $297 in full. Ad spend paid directly to Meta and carrier usage already consumed are separate.
+
+Do I own my website, domain, and ad account?
+
+Your Meta ad account, pixel, audiences, and data are yours from day one because we work inside your Business Manager. Your website build is free under the $297/month plan, and the website is yours to keep after three months of service, even if you cancel.
+
+Are website revisions and ad updates really included?
+
+Yes. Ongoing website edits, hosting, maintenance, and ad creative refreshes are all included in the $297/month plan. You review and approve your website and ads before anything goes live.
+
+What happens after I sign up?
+
+Right after checkout, you pick a time for a short onboarding call. We collect your services, service area, calendar, and access, then build your website, AI booking engine, review automation, and first Meta ad campaign in 2–4 days for your approval before launch.
 
 How fast will I see results?
 
-The AI receptionist starts capturing calls the day it goes live. Reviews move within 2–4 weeks. Meta ads exit the learning phase after about 50 conversions within 7 days. A new website typically takes 2–4 days to build, and its conversion improvement shows up in your first full month of traffic.
+Your AI booking engine starts answering calls the day it goes live. Reviews move within 2–4 weeks. Meta ads exit the learning phase after about 50 conversions within 7 days, and a new website typically goes live in 2–4 days. Results vary by market, offer, and ad budget.
 
-Do you work with businesses in my area?
+What if I only want a website, or already have one I like?
 
-Yes. I work with service businesses in Sacramento, nationwide and worldwide. Your service area is a targeting setting, not a limitation.
+If you strictly only want a website, we offer a standalone Custom Web Build starting at $499 flat plus $99/month for hosting, domain, maintenance, and changes. If you already have a website you love and want the $297/month system, keep your site and we will plug the AI booking engine, reviews, and Meta ads into it.
 
-What industries do you work with?
+What industries and areas do you work with?
 
-Home services, HVAC, plumbing, roofing, electrical, landscaping, auto repair, dental, med spas, and other appointment-driven local businesses. If your revenue depends on people calling and booking, we're a fit.
+Home services, HVAC, plumbing, roofing, electrical, landscaping, auto repair, dental, med spas, and other appointment-driven local businesses in Sacramento, nationwide, and worldwide. If your revenue depends on people calling and booking, we're a fit.
 
-What if I already have a website I like?
+Who runs WEBsynthiq, and who will I work with?
 
-Then keep it. We'll plug the AI receptionist, review system, and ads into what you already have. We only rebuild a site when it's the thing holding you back — and we'll tell you plainly if it isn't.
+WEBsynthiq is run by founder Fabian, a former aircraft dispatcher, from Sacramento, California. Founded in 2025, there are no account manager handoffs: the person you talk to is the person building and managing your system.
+
+What are your hours, and can I test the AI first?
+
+Monday–Friday, 9am–5pm Pacific, at [(916) 235-9935](tel:+19162359935). Want to hear the AI receptionist and try it yourself? Call the 24/7 demo line at [(916) 313-8661](tel:+19163138661).
 
 Free Growth Audit
 

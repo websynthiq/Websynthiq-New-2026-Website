@@ -155,6 +155,15 @@ How fast will I see results?
 
 Reviews typically start arriving in the first week. Rating and map position shift over 30–90 days, depending on your volume of completed jobs and how competitive your area is.
 
+The Complete Booking Engine · $297/month
+
+## Automated Google reviews — included in our $297/mo plan.
+
+Comes bundled with your custom website (hosting, maintenance, and revisions), 24/7 AI booking engine, and Meta ads management. No contracts, 14-day money-back guarantee. Only extra costs are pass-through SMS, phone, and email usage plus Meta ad spend ($20/day min).
+
+[Get Started — $297/mo](https://buy.stripe.com/aFa5kE2FZ4IEdx30R20480a)
+[See full breakdown](https://websynthiq.com/#pricing)
+
 Free Growth Audit
 
 ## See how your reviews stack up

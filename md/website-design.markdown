@@ -186,7 +186,7 @@ FAQ
 
 How much do small business web design services cost?
 
-A custom website starts at $499 flat + $99/month, which covers hosting, your domain, maintenance and changes. Price moves with the number of service pages, whether you need copywriting and photography, and whether you're adding booking or payment functionality. You get a fixed quote before any work begins — no line-item surprises.
+You have two options. Your custom website build, hosting, maintenance, and ongoing revisions are included at no setup fee inside [The Complete Booking Engine ($297/month)](https://websynthiq.com/#pricing), alongside our 24/7 AI booking engine, Google reviews, and Meta ads management — and the website is yours to keep after three months. If you strictly only want a website, a standalone Custom Web Build starts at $499 flat + $99/month for hosting, domain, maintenance, and changes.
 
 How long does it take to build?
 
@@ -207,6 +207,15 @@ Yes — you own the domain, the content, and the site itself. The exact terms ar
 Can you write the content?
 
 Yes. Most service business owners don't have time to write a dozen service pages, so copywriting is part of the build. We interview you once and write from that.
+
+The Complete Booking Engine · $297/month
+
+## Website build, hosting, maintenance & revisions — all included.
+
+Get your custom website alongside our 24/7 AI booking engine, automated Google reviews, and Meta ads management for $297/month. No contracts, 14-day money-back guarantee, and your site is yours to keep after 3 months. Standalone web builds also available from $499 + $99/month.
+
+[Get Started — $297/mo](https://buy.stripe.com/aFa5kE2FZ4IEdx30R20480a)
+[See full breakdown](https://websynthiq.com/#pricing)
 
 Free Growth Audit
 

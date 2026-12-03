@@ -1,6 +1,6 @@
 # WEBsynthiq
 
-> WEBsynthiq is a Sacramento, California digital marketing agency for appointment-driven service businesses. It builds websites that convert, runs 24/7 AI receptionists, automates Google review collection, and manages Meta (Facebook and Instagram) ads, sold as flat monthly plans with no contracts and no setup fees.
+> WEBsynthiq is a Sacramento, California digital marketing agency for appointment-driven service businesses. It builds websites that convert, runs 24/7 AI booking engines (AI receptionists), automates Google review collection, and manages Meta (Facebook and Instagram) ads — all included in one $297/month plan with no contracts, no setup fees, and a 14-day money-back guarantee.
 
 - Founded in 2025 by Fabian, a former aircraft dispatcher. Based in Sacramento, CA; serves clients in Sacramento, across the US and worldwide.
 - Who it's for: home services, HVAC, plumbing, roofing, electrical, landscaping, auto repair, dental, med spas, and other local businesses whose revenue depends on people calling and booking.
@@ -17,12 +17,10 @@
 
 ## Pricing
 
-- [Plans and pricing](https://websynthiq.com/#pricing): Three monthly plans, no contracts, no setup fees.
-  - Core System, $297/month: custom website with hosting and domain, 24/7 AI website chat agent, automated appointment reminders, automated Google review system, ongoing SEO.
-  - Call Capture System, $497/month: everything in Core plus a 24/7 AI receptionist, missed-call text-back, instant owner alerts, up to 750 AI minutes a month.
-  - All-Inclusive Growth System, $697/month: up to 1,500 AI minutes a month, with Meta Ads management included free ($300/month value). Ad budget is paid directly to Meta, minimum $20/day.
-  - Meta Ads management on its own: $300/month plus ad spend.
-  - Custom web build: from $499 flat plus $99/month.
+- [Plans and pricing](https://websynthiq.com/#pricing): One flagship all-inclusive plan, plus a website-only option. No contracts, no setup fees, 14-day money-back guarantee.
+  - The Complete Booking Engine, $297/month: custom website build, hosting, maintenance, and ongoing website revisions; 24/7 AI Booking Engine (AI receptionist, web chat, missed-call text-back, calendar booking, and automated reminders); automated Google review generation; and done-for-you Meta (Facebook and Instagram) ad management. Website is yours to keep after three months of service, even if you cancel.
+  - Separate client costs: pass-through usage fees for SMS, phone, and email, plus Meta ad spend paid directly to Meta ($20/day minimum).
+  - Standalone Custom Web Build (website-only option): from $499 flat plus $99/month for hosting, domain, maintenance, and ongoing changes.
 
 ## Company
 

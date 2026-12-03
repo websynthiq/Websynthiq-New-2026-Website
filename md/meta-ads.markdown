@@ -123,7 +123,7 @@ FAQ
 
 How much should a small business spend on Meta ads?
 
-Start with enough daily budget for each ad set to reach about 50 conversions within 7 days. That's how Meta exits the learning phase and its optimization gets reliable. Spending less doesn't produce a smaller version of the result; it usually produces no result at all. We'll give you the specific number for your market on the audit call.
+Meta ad management is included in [The Complete Booking Engine ($297/month)](https://websynthiq.com/#pricing), and your ad spend is paid directly to Meta with a $20/day minimum. Start with enough daily budget for each ad set to reach about 50 conversions within 7 days so Meta's optimization exits the learning phase reliably. We'll give you the specific number for your market on the onboarding or audit call.
 
 How long before Meta ads work?
 
@@ -148,6 +148,15 @@ Yes, and it's not optional. Homepages are built to serve everyone; ad traffic ne
 Who owns the ad account?
 
 You do. We work inside your Business Manager, so if we ever part ways, your account, pixel, audiences, and data stay with you.
+
+The Complete Booking Engine · $297/month
+
+## Done-for-you Meta ads — included in our $297/mo plan.
+
+Ad setup, creative, and weekly optimization included alongside your custom website (hosting, maintenance, and revisions), 24/7 AI booking engine, and automated Google reviews. No contracts, 14-day money-back guarantee. Ad spend goes directly to Meta ($20/day min) plus pass-through SMS, phone, and email usage.
+
+[Get Started — $297/mo](https://buy.stripe.com/aFa5kE2FZ4IEdx30R20480a)
+[See full breakdown](https://websynthiq.com/#pricing)
 
 Free Growth Audit
 

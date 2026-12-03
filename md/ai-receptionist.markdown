@@ -176,6 +176,15 @@ What if I hate it?
 
 Then we turn it off and your calls route exactly as they did before — forwarding is reversible in minutes. You'll get the exact cancellation terms in writing before anything goes live.
 
+The Complete Booking Engine · $297/month
+
+## Your 24/7 AI Booking Engine — included in one $297/mo plan.
+
+Includes the AI receptionist, website build with hosting and revisions, automated Google reviews, and Meta ads management. No contracts, no setup fees, 14-day money-back guarantee. Only extra costs are pass-through SMS, phone, and email usage plus Meta ad spend ($20/day min).
+
+[Get Started — $297/mo](https://buy.stripe.com/aFa5kE2FZ4IEdx30R20480a)
+[See full breakdown](https://websynthiq.com/#pricing)
+
 Free Growth Audit
 
 ## Run it against your business
