@@ -110,6 +110,48 @@ Day 4
 
 We migrate, test on real devices, set up call and form tracking, and hand you a dashboard with the numbers that matter.
 
+Recent work
+
+## Websites built for real local businesses
+
+Six recent builds for local businesses, shown on desktop and mobile.
+
+01 / Midtown Sacramento
+
+### The Flamingo House
+
+Bar, restaurant, and live music venue in Midtown Sacramento. Visitors see upcoming shows and private party booking right away, with a call button at the top on desktop and mobile.
+
+02 / Downtown Sacramento
+
+### Darling Aviary
+
+Rooftop bar and restaurant in Downtown Sacramento. Guests can pull up the menu on a phone or book a private event in a couple of taps.
+
+03 / Renton, WA
+
+### Renton Ruta Segura
+
+Bilingual driving consultancy in Renton, Washington. Visitors switch between English and Spanish in one tap and book a consultation straight from the homepage.
+
+04 / Auto Detailing
+
+### DS Auto Detailing
+
+Interior and exterior auto detailing shop. Visitors can check detailing packages and request a quote or call right from the top of the page.
+
+05 / Portland, OR
+
+### Castillos Landscaping
+
+Residential landscaping company serving Portland and surrounding areas. The homepage leads directly into a free quote request and project photos on desktop and mobile.
+
+06 / Restaurant
+
+### Taqueria El Buen Pastor
+
+Local street taco shop offering pickup and delivery. Guests can open the menu and place an order straight from the homepage on a phone.
+
 What clients say
 
 ## Results from real clients

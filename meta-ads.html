@@ -35,11 +35,10 @@
   <link rel="icon" href="/favicon.ico" sizes="any">
   <link rel="icon" href="/assets/img/favicon-48.png" type="image/png" sizes="48x48">
   <link rel="apple-touch-icon" href="/assets/img/apple-touch-icon.png">
-  <link rel="preload" as="image" imagesrcset="/assets/img/meta-ads-agency-small-business-640.webp 640w, /assets/img/meta-ads-agency-small-business-1200.webp 1200w" imagesizes="(max-width: 1020px) 1px, (max-width: 1280px) 40vw, 490px" media="(min-width: 1021px)" fetchpriority="high">
   <!-- Marks JS as available before first paint; un-hides reveal content if main.js never loads -->
   <script>document.documentElement.classList.add("js");setTimeout(function(){if(!window.__wsMotion)document.documentElement.classList.remove("js")},3000)</script>
-  <script>(function(){var t;try{t=localStorage.getItem("ws_theme")}catch(e){}if(t!=="light"&&t!=="dark"){t=window.matchMedia&&window.matchMedia("(prefers-color-scheme: dark)").matches?"dark":"light"}document.documentElement.setAttribute("data-theme",t);var m=document.querySelector('meta[name="theme-color"]');if(m)m.setAttribute("content",t==="dark"?"#181818":"#FAF9F6")})();</script>
-  <link rel="stylesheet" href="/css/styles.css?v=6">
+  <script>(function(){var t;try{t=localStorage.getItem("ws_theme")}catch(e){}if(t!=="light"&&t!=="dark"){t="light"}document.documentElement.setAttribute("data-theme",t);var m=document.querySelector('meta[name="theme-color"]');if(m)m.setAttribute("content",t==="dark"?"#181818":"#FAF9F6")})();</script>
+  <link rel="stylesheet" href="/css/styles.css?v=13">
   <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -239,8 +238,60 @@
           </div>
           <p class="microcopy">We'll audit your ad account live and show you what's wasting spend.</p>
         </div>
-        <div class="hero-visual">
-          <img src="/assets/img/meta-ads-agency-small-business.jpg" srcset="/assets/img/meta-ads-agency-small-business-640.webp 640w, /assets/img/meta-ads-agency-small-business-1200.webp 1200w" sizes="(max-width: 1020px) 1px, (max-width: 1280px) 40vw, 490px" alt="Ascending glowing bar chart representing Meta ads campaign growth for a service business" width="1200" height="1200" fetchpriority="high" decoding="async">
+        <div class="hero-visual hero-visual-mock" aria-hidden="true">
+          <div class="site-mock ads-mock">
+            <div class="sm-browser">
+              <div class="sm-bar">
+                <span class="cm-live"><span class="sm-live-dot"></span>Meta Ads · Active Campaign</span>
+                <span class="sm-speed"><span class="sm-dot"></span>30-Day View</span>
+              </div>
+              <div class="sm-page">
+                <div class="am-head">
+                  <div>
+                    <div class="am-sub">Facebook + Instagram · 15 mi radius</div>
+                    <div class="am-title">Seasonal Tune-Up &amp; Repair</div>
+                  </div>
+                  <span class="am-badge">$80 / Job</span>
+                </div>
+                <div class="am-funnel">
+                  <div class="am-step">
+                    <div class="am-step-top">
+                      <span class="am-step-label">Local Ad Clicks</span>
+                      <span class="am-step-val">312</span>
+                    </div>
+                    <div class="am-track"><span class="am-bar" style="width: 100%"></span></div>
+                  </div>
+                  <div class="am-step">
+                    <div class="am-step-top">
+                      <span class="am-step-label">Qualified Leads</span>
+                      <span class="am-step-val">48</span>
+                    </div>
+                    <div class="am-track"><span class="am-bar am-bar-mid" style="width: 62%"></span></div>
+                  </div>
+                  <div class="am-step am-step-win">
+                    <div class="am-step-top">
+                      <span class="am-step-label">Booked Jobs <span class="rm-badge">Tracked</span></span>
+                      <span class="am-step-val">19</span>
+                    </div>
+                    <div class="am-track"><span class="am-bar am-bar-win" style="width: 40%"></span></div>
+                  </div>
+                </div>
+                <div class="sm-metrics">
+                  <div><strong>$80</strong><span>Cost / job</span></div>
+                  <div><strong>19</strong><span>Jobs booked</span></div>
+                  <div><strong>8.0×</strong><span>Return</span></div>
+                </div>
+              </div>
+            </div>
+            <div class="sm-toast">
+              <div class="sm-toast-head">
+                <span class="sm-live-dot"></span>
+                <span>Meta lead booked · 4m ago</span>
+              </div>
+              <div class="sm-toast-title">AC Diagnostic · Thu 10:30 AM</div>
+              <div class="sm-toast-meta">Instagram ad → Qualified form → Calendar <span class="sm-check">✓</span></div>
+            </div>
+          </div>
         </div>
       </div>
     </section>
@@ -488,7 +539,7 @@
     <a class="btn btn-primary" href="#book" data-audit-open="sticky">Book Free Audit</a>
   </div>
 
-  <script src="/js/main.js?v=6"></script>
+  <script src="/js/main.js?v=11"></script>
   <script src="https://widgets.leadconnectorhq.com/loader.js" data-resources-url="https://widgets.leadconnectorhq.com/chat-widget/loader.js" data-widget-id="68e4caf4969ef10370d27c40"></script>
 </body>
 </html>

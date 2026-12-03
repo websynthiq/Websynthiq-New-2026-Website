@@ -35,11 +35,10 @@
   <link rel="icon" href="/favicon.ico" sizes="any">
   <link rel="icon" href="/assets/img/favicon-48.png" type="image/png" sizes="48x48">
   <link rel="apple-touch-icon" href="/assets/img/apple-touch-icon.png">
-  <link rel="preload" as="image" imagesrcset="/assets/img/ai-receptionist-small-business-640.webp 640w, /assets/img/ai-receptionist-small-business-1200.webp 1200w" imagesizes="(max-width: 1020px) 1px, (max-width: 1280px) 40vw, 490px" media="(min-width: 1021px)" fetchpriority="high">
   <!-- Marks JS as available before first paint; un-hides reveal content if main.js never loads -->
   <script>document.documentElement.classList.add("js");setTimeout(function(){if(!window.__wsMotion)document.documentElement.classList.remove("js")},3000)</script>
-  <script>(function(){var t;try{t=localStorage.getItem("ws_theme")}catch(e){}if(t!=="light"&&t!=="dark"){t=window.matchMedia&&window.matchMedia("(prefers-color-scheme: dark)").matches?"dark":"light"}document.documentElement.setAttribute("data-theme",t);var m=document.querySelector('meta[name="theme-color"]');if(m)m.setAttribute("content",t==="dark"?"#181818":"#FAF9F6")})();</script>
-  <link rel="stylesheet" href="/css/styles.css?v=6">
+  <script>(function(){var t;try{t=localStorage.getItem("ws_theme")}catch(e){}if(t!=="light"&&t!=="dark"){t="light"}document.documentElement.setAttribute("data-theme",t);var m=document.querySelector('meta[name="theme-color"]');if(m)m.setAttribute("content",t==="dark"?"#181818":"#FAF9F6")})();</script>
+  <link rel="stylesheet" href="/css/styles.css?v=13">
   <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -247,8 +246,53 @@
           </div>
           <p class="microcopy"><a href="#demo">Hear a live demo answer a call on the spot ↓</a></p>
         </div>
-        <div class="hero-visual">
-          <img src="/assets/img/ai-receptionist-small-business.jpg" srcset="/assets/img/ai-receptionist-small-business-640.webp 640w, /assets/img/ai-receptionist-small-business-1200.webp 1200w" sizes="(max-width: 1020px) 1px, (max-width: 1280px) 40vw, 490px" alt="Glowing blue voice waveform sphere representing an AI receptionist answering small business calls 24/7" width="1200" height="1200" fetchpriority="high" decoding="async">
+        <div class="hero-visual hero-visual-mock" aria-hidden="true">
+          <div class="site-mock call-mock">
+            <div class="sm-browser">
+              <div class="sm-bar">
+                <span class="cm-live"><span class="sm-live-dot"></span>Live call · 11:04 PM</span>
+                <span class="sm-speed"><span class="sm-dot"></span>1st ring · 24/7</span>
+              </div>
+              <div class="sm-page">
+                <div class="cm-header">
+                  <div>
+                    <div class="cm-caller">Incoming · (916) 555-0182</div>
+                    <div class="cm-topic">No-cooling AC call · Elk Grove</div>
+                  </div>
+                  <div class="cm-wave">
+                    <span></span><span></span><span></span><span></span><span></span>
+                  </div>
+                </div>
+                <div class="cm-transcript">
+                  <div class="cm-msg cm-msg-caller">
+                    <span class="cm-role">Caller</span>
+                    <span class="cm-text">Our AC stopped cooling tonight. Can someone come out tomorrow morning?</span>
+                  </div>
+                  <div class="cm-msg cm-msg-ai">
+                    <span class="cm-role">AI Receptionist</span>
+                    <span class="cm-text">I have a technician open tomorrow at 9:00 AM. What's your name and address so I can lock that in?</span>
+                  </div>
+                  <div class="cm-msg cm-msg-caller">
+                    <span class="cm-role">Caller</span>
+                    <span class="cm-text">Mike Alvarez, 4120 Laguna Blvd.</span>
+                  </div>
+                </div>
+                <div class="sm-metrics">
+                  <div><strong>1st ring</strong><span>Answer speed</span></div>
+                  <div><strong>24/7</strong><span>Always on</span></div>
+                  <div><strong>100%</strong><span>Calls logged</span></div>
+                </div>
+              </div>
+            </div>
+            <div class="sm-toast">
+              <div class="sm-toast-head">
+                <span class="sm-live-dot"></span>
+                <span>Booked &amp; texted · 42s call</span>
+              </div>
+              <div class="sm-toast-title">AC repair · Tomorrow, 9:00 AM</div>
+              <div class="sm-toast-meta">Added to calendar · Owner texted details <span class="sm-check">✓</span></div>
+            </div>
+          </div>
         </div>
       </div>
     </section>
@@ -291,7 +335,6 @@
           </div>
 
           <div class="demo-foot">
-            <a class="demo-number" href="tel:+19163138661">(916) 313-8661</a>
             <p class="demo-disclosure">Calls to this demo line may be recorded for quality and training.</p>
           </div>
 
@@ -590,7 +633,7 @@
     <a class="btn btn-primary" href="#book" data-audit-open="sticky">Book Free Audit</a>
   </div>
 
-  <script src="/js/main.js?v=6"></script>
+  <script src="/js/main.js?v=11"></script>
   <script src="https://widgets.leadconnectorhq.com/loader.js" data-resources-url="https://widgets.leadconnectorhq.com/chat-widget/loader.js" data-widget-id="68e4caf4969ef10370d27c40"></script>
 </body>
 </html>

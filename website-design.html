@@ -37,8 +37,8 @@
   <link rel="apple-touch-icon" href="/assets/img/apple-touch-icon.png">
   <!-- Marks JS as available before first paint; un-hides reveal content if main.js never loads -->
   <script>document.documentElement.classList.add("js");setTimeout(function(){if(!window.__wsMotion)document.documentElement.classList.remove("js")},3000)</script>
-  <script>(function(){var t;try{t=localStorage.getItem("ws_theme")}catch(e){}if(t!=="light"&&t!=="dark"){t=window.matchMedia&&window.matchMedia("(prefers-color-scheme: dark)").matches?"dark":"light"}document.documentElement.setAttribute("data-theme",t);var m=document.querySelector('meta[name="theme-color"]');if(m)m.setAttribute("content",t==="dark"?"#181818":"#FAF9F6")})();</script>
-  <link rel="stylesheet" href="/css/styles.css?v=7">
+  <script>(function(){var t;try{t=localStorage.getItem("ws_theme")}catch(e){}if(t!=="light"&&t!=="dark"){t="light"}document.documentElement.setAttribute("data-theme",t);var m=document.querySelector('meta[name="theme-color"]');if(m)m.setAttribute("content",t==="dark"?"#181818":"#FAF9F6")})();</script>
+  <link rel="stylesheet" href="/css/styles.css?v=11">
   <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -403,6 +403,79 @@
       </div>
     </section>
 
+    <!-- RECENT WORK -->
+    <section class="hairline-top" id="work">
+      <div class="wrap">
+        <div class="section-head reveal">
+          <span class="eyebrow">Recent work</span>
+          <h2 class="display">Websites built for <span class="accent">real local businesses</span></h2>
+          <p class="lede">Six recent builds for local businesses, shown on desktop and mobile.</p>
+        </div>
+        <div class="portfolio-grid reveal">
+          <article class="portfolio-card">
+            <div class="portfolio-stage">
+              <img src="/assets/img/portfolio-flamingo-house.webp" alt="The Flamingo House Social Club website shown on a laptop and iPhone" width="833" height="536" loading="lazy" decoding="async">
+            </div>
+            <div class="portfolio-body">
+              <span class="portfolio-meta">01 / Midtown Sacramento</span>
+              <h3>The Flamingo House</h3>
+              <p>Bar, restaurant, and live music venue in Midtown Sacramento. Visitors see upcoming shows and private party booking right away, with a call button at the top on desktop and mobile.</p>
+            </div>
+          </article>
+          <article class="portfolio-card">
+            <div class="portfolio-stage">
+              <img src="/assets/img/portfolio-darling-aviary.webp" alt="Darling Aviary rooftop bar and restaurant website shown on a laptop and iPhone" width="860" height="502" loading="lazy" decoding="async">
+            </div>
+            <div class="portfolio-body">
+              <span class="portfolio-meta">02 / Downtown Sacramento</span>
+              <h3>Darling Aviary</h3>
+              <p>Rooftop bar and restaurant in Downtown Sacramento. Guests can pull up the menu on a phone or book a private event in a couple of taps.</p>
+            </div>
+          </article>
+          <article class="portfolio-card">
+            <div class="portfolio-stage">
+              <img src="/assets/img/portfolio-renton-ruta-segura.webp" alt="Renton Ruta Segura bilingual driving consultancy website shown on a laptop and iPhone" width="860" height="502" loading="lazy" decoding="async">
+            </div>
+            <div class="portfolio-body">
+              <span class="portfolio-meta">03 / Renton, WA</span>
+              <h3>Renton Ruta Segura</h3>
+              <p>Bilingual driving consultancy in Renton, Washington. Visitors switch between English and Spanish in one tap and book a consultation straight from the homepage.</p>
+            </div>
+          </article>
+          <article class="portfolio-card">
+            <div class="portfolio-stage">
+              <img src="/assets/img/portfolio-auto-detailing.webp" alt="Auto detailing website shown on a laptop and iPhone" width="860" height="499" loading="lazy" decoding="async">
+            </div>
+            <div class="portfolio-body">
+              <span class="portfolio-meta">04 / Auto Detailing</span>
+              <h3>DS Auto Detailing</h3>
+              <p>Interior and exterior auto detailing shop. Visitors can check detailing packages and request a quote or call right from the top of the page.</p>
+            </div>
+          </article>
+          <article class="portfolio-card">
+            <div class="portfolio-stage">
+              <img src="/assets/img/portfolio-castillos-landscaping.webp" alt="Castillos Landscaping website shown on a laptop and iPhone" width="860" height="500" loading="lazy" decoding="async">
+            </div>
+            <div class="portfolio-body">
+              <span class="portfolio-meta">05 / Portland, OR</span>
+              <h3>Castillos Landscaping</h3>
+              <p>Residential landscaping company serving Portland and surrounding areas. The homepage leads directly into a free quote request and project photos on desktop and mobile.</p>
+            </div>
+          </article>
+          <article class="portfolio-card">
+            <div class="portfolio-stage">
+              <img src="/assets/img/portfolio-el-buen-pastor.webp" alt="Taqueria El Buen Pastor website shown on a laptop and iPhone" width="860" height="500" loading="lazy" decoding="async">
+            </div>
+            <div class="portfolio-body">
+              <span class="portfolio-meta">06 / Restaurant</span>
+              <h3>Taqueria El Buen Pastor</h3>
+              <p>Local street taco shop offering pickup and delivery. Guests can open the menu and place an order straight from the homepage on a phone.</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
     <!-- ============ PROOF ============ -->
     <section class="panel-section" id="results">
       <div class="wrap">
@@ -569,7 +642,7 @@
     <a class="btn btn-primary" href="#book" data-audit-open="sticky">Book Free Audit</a>
   </div>
 
-  <script src="/js/main.js?v=6"></script>
+  <script src="/js/main.js?v=11"></script>
   <script src="https://widgets.leadconnectorhq.com/loader.js" data-resources-url="https://widgets.leadconnectorhq.com/chat-widget/loader.js" data-widget-id="68e4caf4969ef10370d27c40"></script>
 </body>
 </html>

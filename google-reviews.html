@@ -35,11 +35,10 @@
   <link rel="icon" href="/favicon.ico" sizes="any">
   <link rel="icon" href="/assets/img/favicon-48.png" type="image/png" sizes="48x48">
   <link rel="apple-touch-icon" href="/assets/img/apple-touch-icon.png">
-  <link rel="preload" as="image" imagesrcset="/assets/img/google-review-management-service-640.webp 640w, /assets/img/google-review-management-service-1200.webp 1200w" imagesizes="(max-width: 1020px) 1px, (max-width: 1280px) 40vw, 490px" media="(min-width: 1021px)" fetchpriority="high">
   <!-- Marks JS as available before first paint; un-hides reveal content if main.js never loads -->
   <script>document.documentElement.classList.add("js");setTimeout(function(){if(!window.__wsMotion)document.documentElement.classList.remove("js")},3000)</script>
-  <script>(function(){var t;try{t=localStorage.getItem("ws_theme")}catch(e){}if(t!=="light"&&t!=="dark"){t=window.matchMedia&&window.matchMedia("(prefers-color-scheme: dark)").matches?"dark":"light"}document.documentElement.setAttribute("data-theme",t);var m=document.querySelector('meta[name="theme-color"]');if(m)m.setAttribute("content",t==="dark"?"#181818":"#FAF9F6")})();</script>
-  <link rel="stylesheet" href="/css/styles.css?v=6">
+  <script>(function(){var t;try{t=localStorage.getItem("ws_theme")}catch(e){}if(t!=="light"&&t!=="dark"){t="light"}document.documentElement.setAttribute("data-theme",t);var m=document.querySelector('meta[name="theme-color"]');if(m)m.setAttribute("content",t==="dark"?"#181818":"#FAF9F6")})();</script>
+  <link rel="stylesheet" href="/css/styles.css?v=13">
   <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -239,8 +238,58 @@
           </div>
           <p class="microcopy">We'll compare your review profile to your top 3 competitors, live.</p>
         </div>
-        <div class="hero-visual">
-          <img src="/assets/img/google-review-management-service.jpg" srcset="/assets/img/google-review-management-service-640.webp 640w, /assets/img/google-review-management-service-1200.webp 1200w" sizes="(max-width: 1020px) 1px, (max-width: 1280px) 40vw, 490px" alt="Five glowing crystalline stars representing Google review management for local service businesses" width="1200" height="1200" fetchpriority="high" decoding="async">
+        <div class="hero-visual hero-visual-mock" aria-hidden="true">
+          <div class="site-mock review-mock">
+            <div class="sm-browser">
+              <div class="sm-bar">
+                <span class="cm-live"><span class="sm-live-dot"></span>Google Maps · Local 3-Pack</span>
+                <span class="sm-speed"><span class="sm-dot"></span>#1 Ranked</span>
+              </div>
+              <div class="sm-page">
+                <div class="rm-search">
+                  <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></svg>
+                  <span>plumber near me · Sacramento, CA</span>
+                </div>
+                <div class="rm-list">
+                  <div class="rm-row rm-row-top">
+                    <div class="rm-rank">#1</div>
+                    <div class="rm-info">
+                      <div class="rm-name">Your Business <span class="rm-badge">Top Pick</span></div>
+                      <div class="rm-stars"><span class="rm-score">4.9</span> <span class="rm-glyphs">★★★★★</span> <span class="rm-count">(342 reviews)</span></div>
+                    </div>
+                    <span class="rm-call">Call</span>
+                  </div>
+                  <div class="rm-row">
+                    <div class="rm-rank">#2</div>
+                    <div class="rm-info">
+                      <div class="rm-name">Competitor A</div>
+                      <div class="rm-stars"><span class="rm-score">4.4</span> <span class="rm-glyphs">★★★★☆</span> <span class="rm-count">(48 reviews)</span></div>
+                    </div>
+                  </div>
+                  <div class="rm-row">
+                    <div class="rm-rank">#3</div>
+                    <div class="rm-info">
+                      <div class="rm-name">Competitor B</div>
+                      <div class="rm-stars"><span class="rm-score">4.2</span> <span class="rm-glyphs">★★★★☆</span> <span class="rm-count">(29 reviews)</span></div>
+                    </div>
+                  </div>
+                </div>
+                <div class="sm-metrics">
+                  <div><strong>4.9 ★</strong><span>Avg rating</span></div>
+                  <div><strong>+38/mo</strong><span>New reviews</span></div>
+                  <div><strong>100%</strong><span>Replied to</span></div>
+                </div>
+              </div>
+            </div>
+            <div class="sm-toast">
+              <div class="sm-toast-head">
+                <span class="sm-live-dot"></span>
+                <span>New 5-star review · 3m ago</span>
+              </div>
+              <div class="sm-toast-title">"Showed up same day and fixed it in an hour."</div>
+              <div class="sm-toast-meta">Auto-requested after job · Reply posted <span class="sm-check">✓</span></div>
+            </div>
+          </div>
         </div>
       </div>
     </section>
@@ -499,7 +548,7 @@
     <a class="btn btn-primary" href="#book" data-audit-open="sticky">Book Free Audit</a>
   </div>
 
-  <script src="/js/main.js?v=6"></script>
+  <script src="/js/main.js?v=11"></script>
   <script src="https://widgets.leadconnectorhq.com/loader.js" data-resources-url="https://widgets.leadconnectorhq.com/chat-widget/loader.js" data-widget-id="68e4caf4969ef10370d27c40"></script>
 </body>
 </html>

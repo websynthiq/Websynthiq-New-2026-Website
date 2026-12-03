@@ -28,8 +28,6 @@ WEBsynthiq AI
 Receptionist
 mobile](tel:+19163138661)
 
-[(916) 313-8661](tel:+19163138661)
-
 Calls to this demo line may be recorded for quality and training.
 
 The problem
