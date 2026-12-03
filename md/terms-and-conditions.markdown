@@ -105,7 +105,6 @@ Growth systems for service businesses. A website that converts, an AI receptioni
 WEBsynthiq
 Based in Sacramento, CA
 Serving clients across the US and worldwide
-Mon to Fri, 9am to 5pm Pacific
 
 - [Google Business Profile](https://share.google/SXcuYoJjGl1R3kotM)
 - [Instagram](https://www.instagram.com/websynthiq.ai)
